@@ -1,0 +1,52 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\EDY\\.ohos\\config\\default_ohos_qupomYvb6VDz__NhgorpaTO1p5h6dl1y23i39Yz4y3E=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B96E88AB2FC68D9F1A3AB525B6254387816EDA8A9512815774581C651F81F76B43FEECA89722342",
+          "profile": "C:\\Users\\EDY\\.ohos\\config\\default_ohos_qupomYvb6VDz__NhgorpaTO1p5h6dl1y23i39Yz4y3E=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\EDY\\.ohos\\config\\default_ohos_qupomYvb6VDz__NhgorpaTO1p5h6dl1y23i39Yz4y3E=.p12",
+          "storePassword": "0000001B8C06B8864759B404B4CAF398BDF6A46E4126CA589B48F0E33B34C79744EE60168EEE38ED0F265C"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.1.0(18)",
+        "runtimeOS": "HarmonyOS",
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "profile"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
